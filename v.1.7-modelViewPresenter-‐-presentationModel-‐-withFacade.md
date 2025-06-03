@@ -7,7 +7,7 @@
 
 ## Enfoque
 
-El objetivo de esta versión es aplicar el patrón fachada enb los controladores para que las vistas no tengan que aceptar a todos los controladores.
+El objetivo de esta versión es aplicar el patrón fachada en los controladores para que las vistas no tengan que aceptar a todos los controladores.
 
   - Arquitectura Documento/Vista mediante **Patrón de Vista Separada**  
     * **Patrón Template Method (Factory Method)**, para clases principales  
