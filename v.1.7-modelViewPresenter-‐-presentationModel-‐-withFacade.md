@@ -34,11 +34,7 @@ El patrón fachada se aplica a través de la nueva clase connect4.controllers.Lo
 
 #### connect4.views.console Package
 
-![Package_connect4.views.console]
-
-![image](https://github.com/user-attachments/assets/24c10ef3-8659-42bc-8e1a-e0e86f844b3d)
-
-
+![image](https://github.com/user-attachments/assets/964be854-7eb7-46fe-9e7a-eb82f0849f34)
 
 #### connect4.views.graphics Package
 
