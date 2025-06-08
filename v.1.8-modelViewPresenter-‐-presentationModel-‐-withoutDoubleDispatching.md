@@ -9,7 +9,7 @@
 
 Esta versión pretende achicar la vista quitándole la responsabilidad del control de flujo de ejecución del juego.
 
-El "patrón vista achicada", también conocido como "Humple View Pattern", busca minimizar la responsabilidad de las vistas (la parte de la aplicación que muestra la interfaz al usuario) para facilitar su prueba y mantenimiento. Al achicar la vista, se concentran las funcionalidades de la vista en la lógica de la aplicación, permitiendo que la vista se encargue solo de la presentación.
+El "patrón vista achicada", también conocido como "Humble Object Pattern", busca minimizar la responsabilidad de las vistas (la parte de la aplicación que muestra la interfaz al usuario) para facilitar su prueba y mantenimiento. Al achicar la vista, se concentran las funcionalidades de la vista en la lógica de la aplicación, permitiendo que la vista se encargue solo de la presentación.
 
   - Arquitectura Modelo/Vista/Presentador con Presentador del Modelo con Vista Achicada
 
