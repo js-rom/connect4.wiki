@@ -1,4 +1,4 @@
-# Requisitos 1. *Machine*
+# Requisitos 1. *Gráficos*
 
 * Funcionalidad: **Jugador persona, máquina aleatorio y máquina con inteligencia artificial**
 * Interfaz: **Gráfica y Texto**
